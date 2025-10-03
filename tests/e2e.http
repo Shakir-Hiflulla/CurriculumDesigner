@@ -1,0 +1,11 @@
+### Create a dummy JWT at https://jwt.io with {"sub":"demo"} using your JWT_SECRET
+
+POST http://localhost:8000/design_course
+Authorization: Bearer <your_jwt_here>
+Content-Type: application/json
+
+{
+  "course_title": "Introduction to Information Retrieval and Web Analytics",
+  "level": "Beginner",
+  "top_k": 5
+}
